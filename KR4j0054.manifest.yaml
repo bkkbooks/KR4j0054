@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR4j0054/v1
+canonical_location: https://kanripo.org/bkk/KR4j0054/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 竹齋詩餘
+  date: '2015-08-25 00:48:46.658820'
+  source:
+    repository: kanripo
+    path: KR4j0054
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0054_000.yaml, hash: 'sha256:a64e5efcd73e37a8ae878f4e6afeb3e46e8babc6372e501fea1436931b862f18'}
+  - {seq: 1, filename: KR4j0054_001.yaml, hash: 'sha256:d4ae9d715d6829d5547f841219be51d946cf26af2db6e1b5721c914fc87a6d75'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0054_000.markers.yaml, hash: 'sha256:4f5a716ea6eeec697ac5d7a4dd1c602d093ad45dd95ed7a913d78096b83a4a2d'}
+  - {seq: 1, role: markers, filename: assets/KR4j0054_001.markers.yaml, hash: 'sha256:1500f052b98c81cfb2222af12ce3cc37d6e82b26b98e40c68631202e680fdbf4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0054_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 329
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0054_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7015
+  label: 竹齋詩餘
+  type: section
+  level: 1
+hash: sha256:5b88848f0ee3091674465bcaad3fb2dd30daa4a2a4c7527e70fa6da8a85c7faa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
