@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR4j0054_000.yaml, hash: 'sha256:a64e5efcd73e37a8ae878f4e6afeb3e46e8babc6372e501fea1436931b862f18'}
-  - {seq: 1, filename: KR4j0054_001.yaml, hash: 'sha256:d4ae9d715d6829d5547f841219be51d946cf26af2db6e1b5721c914fc87a6d75'}
+  - {seq: 0, filename: KR4j0054_000.yaml, hash: 'sha256:39693adc0180b4075e89b94c3ac439920396715857fec18bcd685a3916e0506c'}
+  - {seq: 1, filename: KR4j0054_001.yaml, hash: 'sha256:2d7e1585627931e5cabb5321fcf946a9b2d39d6476131a8fa5a1bd52135d7212'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0054_000.markers.yaml, hash: 'sha256:4f5a716ea6eeec697ac5d7a4dd1c602d093ad45dd95ed7a913d78096b83a4a2d'}
-  - {seq: 1, role: markers, filename: assets/KR4j0054_001.markers.yaml, hash: 'sha256:1500f052b98c81cfb2222af12ce3cc37d6e82b26b98e40c68631202e680fdbf4'}
+  - {seq: 0, role: markers, filename: assets/KR4j0054_000.markers.yaml, hash: 'sha256:da5bba4359c565773dfd819b6fd4de2ff10c68851e3d8f5654a9fff8171ed9e8'}
+  - {seq: 1, role: markers, filename: assets/KR4j0054_001.markers.yaml, hash: 'sha256:85948ddc58cc956dbac0530f02808e01d81bbce1179764470fecd8939614cc31'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,4 @@ table_of_contents:
   label: 竹齋詩餘
   type: section
   level: 1
-hash: sha256:5b88848f0ee3091674465bcaad3fb2dd30daa4a2a4c7527e70fa6da8a85c7faa
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:189273cd172e4c829593f2d153919e2f14c4a70299630d616f3cbda76c4d44d3
