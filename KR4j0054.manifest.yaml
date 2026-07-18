@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR4j0054_000.yaml, hash: 'sha256:60045456e55ef4c87b9d63f8c0fad9492fa167ddd9ea7cc3e2b5bcb3f2ea66a9'}
   - {seq: 1, filename: KR4j0054_001.yaml, hash: 'sha256:27bde40fcec1a321446210aadc19680d6399e70daaf3e4dfabf5913962e5e395'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0054_000.markers.yaml, hash: 'sha256:9a8d9fbe3dd1eabda3246a10aad916b89649d59f960bbf966e5bc3bca5a4b7b2'}
-  - {seq: 1, role: markers, filename: assets/KR4j0054_001.markers.yaml, hash: 'sha256:25c8c41597f5125c41b408da473863b304218e18f6944ea49d480cda7fcd83ed'}
+  - {seq: 0, role: markers, filename: assets/KR4j0054_000.markers.yaml, hash: 'sha256:894500850a72bf3a352ad29a6da8d3373b035941d8fe1969d852636453eaba83'}
+  - {seq: 1, role: markers, filename: assets/KR4j0054_001.markers.yaml, hash: 'sha256:ff4e429df93f7f1069c7daee3b917db6f37bfbf71bcce0c9c8971bc695bde10b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 竹齋詩餘
   type: section
   level: 1
-hash: sha256:4f874ea6e98d222952462c5e43bc98dbedceb89e0171aa47efc5578b80699489
+hash: sha256:e078a2424f642067e93d28084b74ae7e00a9b61ca857b660da625a27bc4dbd0e
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
